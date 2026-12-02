@@ -1,0 +1,1 @@
+{"name": "Mage", "description": "A master of arcane arts whose spells lay waste to everything.", "image": "https://raw.githubusercontent.com/CryptoWarsGame/images/main/mage.png", "attributes": [{"trait_type": "Faction", "value": "Human"}, {"trait_type": "Type", "value": "Caster"}, {"trait_type": "Rarity", "value": "Mythic"}]}

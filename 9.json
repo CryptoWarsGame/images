@@ -1,0 +1,1 @@
+{"name": "Paladin", "description": "A holy warrior wielding the Light, unyielding in attack and defense.", "image": "https://raw.githubusercontent.com/CryptoWarsGame/images/main/paladin.png", "attributes": [{"trait_type": "Faction", "value": "Human"}, {"trait_type": "Type", "value": "Melee"}, {"trait_type": "Rarity", "value": "Legendary"}]}

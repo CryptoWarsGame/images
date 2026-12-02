@@ -1,0 +1,1 @@
+{"name": "Archer", "description": "Guardian of the forests, never missing a shot.", "image": "https://raw.githubusercontent.com/CryptoWarsGame/images/main/archer.png", "attributes": [{"trait_type": "Faction", "value": "Elf"}, {"trait_type": "Type", "value": "Ranged"}, {"trait_type": "Rarity", "value": "Uncommon"}]}

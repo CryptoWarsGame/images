@@ -1,0 +1,1 @@
+{"name": "Ogre Mage", "description": "An ogre that lashes out with spells in a battle rage, deep and unpredictable.", "image": "https://raw.githubusercontent.com/CryptoWarsGame/images/main/ogre_mage.png", "attributes": [{"trait_type": "Faction", "value": "Ogre"}, {"trait_type": "Type", "value": "Caster"}, {"trait_type": "Rarity", "value": "Legendary"}]}

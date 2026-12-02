@@ -1,0 +1,1 @@
+{"name": "Ranger", "description": "An elusive ranger who strikes true from a hundred paces.", "image": "https://raw.githubusercontent.com/CryptoWarsGame/images/main/ranger.png", "attributes": [{"trait_type": "Faction", "value": "Elf"}, {"trait_type": "Type", "value": "Ranged"}, {"trait_type": "Rarity", "value": "Rare"}]}

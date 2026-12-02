@@ -1,0 +1,1 @@
+{"name": "Knight", "description": "A heavily armored knight of the kingdom, charging headlong into battle.", "image": "https://raw.githubusercontent.com/CryptoWarsGame/images/main/knight.png", "attributes": [{"trait_type": "Faction", "value": "Human"}, {"trait_type": "Type", "value": "Melee"}, {"trait_type": "Rarity", "value": "Epic"}]}

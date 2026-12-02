@@ -1,0 +1,1 @@
+{"name": "Berserker", "description": "A warrior consumed by battle fury, growing stronger with every blow.", "image": "https://raw.githubusercontent.com/CryptoWarsGame/images/main/berserker.png", "attributes": [{"trait_type": "Faction", "value": "Orc"}, {"trait_type": "Type", "value": "Melee"}, {"trait_type": "Rarity", "value": "Rare"}]}

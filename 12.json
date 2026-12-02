@@ -1,0 +1,1 @@
+{"name": "Death Knight", "description": "An undead lord riding a nightmare steed, spreading terror wherever he goes.", "image": "https://raw.githubusercontent.com/CryptoWarsGame/images/main/death_knight.png", "attributes": [{"trait_type": "Faction", "value": "Undead"}, {"trait_type": "Type", "value": "Melee"}, {"trait_type": "Rarity", "value": "Mythic"}]}

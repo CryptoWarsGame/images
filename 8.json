@@ -1,0 +1,1 @@
+{"name": "Ogre", "description": "Two heads, two hammers, twice the destruction.", "image": "https://raw.githubusercontent.com/CryptoWarsGame/images/main/ogre.png", "attributes": [{"trait_type": "Faction", "value": "Ogre"}, {"trait_type": "Type", "value": "Melee"}, {"trait_type": "Rarity", "value": "Epic"}]}

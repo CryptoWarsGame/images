@@ -1,0 +1,1 @@
+{"name": "Dragon", "description": "Ruler of the skies, its flames consume all who dare approach.", "image": "https://raw.githubusercontent.com/CryptoWarsGame/images/main/dragon.png", "attributes": [{"trait_type": "Faction", "value": "Dragon"}, {"trait_type": "Type", "value": "Flying"}, {"trait_type": "Rarity", "value": "Mythic"}]}
